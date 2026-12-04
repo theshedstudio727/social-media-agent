@@ -3303,3 +3303,34 @@ but still an external dependency on completing Meta's app review before
   and the Sandcastles `get_personal_analytics` channel-mismatch issue for
   this pipeline to do anything beyond drafting unapproved content, if the
   human decides to keep it running at all.
+- 2026-12-04 (**DEADLINE PASSED — 86 DAYS PAST — routine still firing**):
+  repo was already attached to `main` and identical to `origin/main` at run
+  start (no detached HEAD). `autosheet_get_account` confirms billing status
+  is still `trial_ended` — the Autosheet outage first logged 2026-08-30 is
+  now well past 100 consecutive blocked runs; skipped the paid agent-turn
+  call per the 2026-11-16 reasoning (the free account check is already
+  authoritative). Part A (nothing to render regardless, since the sheet
+  can't be read while billing is broken) and Part B step 5 (sheet append)
+  skipped again as a result. `get_channel_recap` on the explicit handle URL
+  gives real current @the_shedstudio stats: `subscriber_count` 74 (down 1
+  from the 2026-12-02 reading of 75, within normal day-to-day noise, +3
+  since the 71 baseline against the 10,000 goal), and `videos_in_period: 0`
+  with `most_recent_published_at: null` (the 2026-11-02 video has now
+  rolled outside the 30-day lookback window entirely, confirming a full
+  month-plus with no new post). Did not call `get_personal_analytics` this
+  run (50+ consecutive confirmations through 2026-11-27 that it points at
+  the wrong sibling YouTube-Shorts channel is already conclusive). Did not
+  draft new Part B content, same reasoning as 2026-11-08 onward: the
+  deadline is 86 days gone, the sheet can't be appended to while billing is
+  broken, and the real account isn't posting this pipeline's content
+  anyway. Per the standing roughly-weekly push-cadence decision, last push
+  was 2026-11-29 (5 days ago) and nothing material changed today (billing
+  still blocked, follower count flat within noise at 74, no new videos), so
+  no push notification was sent this run; next push due ~2026-12-06 absent
+  a material change before then. The human still needs to disable this
+  routine at https://claude.ai/code/routines or reconfigure it, and still
+  needs to fix the Autosheet billing
+  (https://dashboard.autosheet.com/space/e0f81b59-dc6f-43a6-86b7-e6ff7a496f98/settings/billing/plans)
+  and the Sandcastles `get_personal_analytics` channel-mismatch issue for
+  this pipeline to do anything beyond drafting unapproved content, if the
+  human decides to keep it running at all.
