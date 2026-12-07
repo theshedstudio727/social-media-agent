@@ -3366,3 +3366,38 @@ but still an external dependency on completing Meta's app review before
   and the Sandcastles `get_personal_analytics` channel-mismatch issue for
   this pipeline to do anything beyond drafting unapproved content, if the
   human decides to keep it running at all.
+- 2026-12-07 (**DEADLINE PASSED — 89 DAYS PAST — routine still firing**):
+  repo was on a detached HEAD at run start again, identical to
+  `origin/main` after fetch — `git checkout main && git merge --ff-only
+  origin/main` fast-forwarded 1 commit (yesterday's log entry) cleanly,
+  nothing lost. `autosheet_get_account` confirms billing status is still
+  `trial_ended` — skipped the paid agent-turn call per the 2026-11-16
+  reasoning (the free account check is already authoritative). Part A
+  (nothing to render regardless) and Part B step 5 (sheet append) skipped
+  again as a result. Did not call `get_personal_analytics` for the
+  follow-up check this run either — confirmed once more that it still
+  points at the wrong sibling YouTube-Shorts channel (platform field
+  `youtube-shorts`, content is the Vietnamese-music "Retro Rewind" / "La
+  Isla Bonita" line), so `get_channel_recap` on the explicit Instagram
+  handle URL remains the only reliable source. That gives real current
+  @the_shedstudio stats: `subscriber_count` 74, flat vs. 2026-12-06 (+3
+  since the 71 baseline against the 10,000 goal), 4 videos in the last 30
+  days (most recent 2026-12-05), all "La Isla Bonita" Afrohouse remixes
+  plus a game-music licensing post — still none of this pipeline's 5
+  pillars, confirming the real account continues to run as a separate
+  content line from this repo. Did not draft new Part B content, same
+  reasoning as 2026-11-08 onward: the deadline is 89 days gone, the sheet
+  can't be appended to while billing is broken, and the real account
+  isn't posting this pipeline's content anyway. Per the standing
+  roughly-weekly push-cadence decision, last push was 2026-12-06
+  (yesterday, the explicit next-due date set on 2026-11-29) and nothing
+  material changed today (billing still blocked, follower count flat at
+  74, same unrelated real-account content line), so no push notification
+  was sent this run; next push still due ~2026-12-13 absent a material
+  change before then. The human still needs to disable this routine at
+  https://claude.ai/code/routines or reconfigure it, and still needs to
+  fix the Autosheet billing
+  (https://dashboard.autosheet.com/space/e0f81b59-dc6f-43a6-86b7-e6ff7a496f98/settings/billing/plans)
+  and the Sandcastles `get_personal_analytics` channel-mismatch issue for
+  this pipeline to do anything beyond drafting unapproved content, if the
+  human decides to keep it running at all.
