@@ -3467,3 +3467,39 @@ but still an external dependency on completing Meta's app review before
   and the Sandcastles `get_personal_analytics` channel-mismatch issue for
   this pipeline to do anything beyond drafting unapproved content, if the
   human decides to keep it running at all.
+- 2026-12-10 (**DEADLINE PASSED — 92 DAYS PAST — routine still firing**):
+  repo was on a **detached HEAD** at run start again (local HEAD already
+  identical to `origin/main` after fetch — resolved cleanly, nothing lost).
+  `autosheet_get_account` confirms billing is still `trial_ended` (now ~102
+  days since the 2026-08-30 cutoff, never fixed) — skipped Part A/B-step-5
+  again as a result. Called `get_personal_analytics` again out of caution
+  and confirmed it is *still* conclusively the wrong sibling channel (a
+  YouTube Shorts channel posting Vietnamese-instrument/Afrohouse/Italo-disco
+  remix content, "verified" since 2026-10-05, 47 followers) — this is not
+  an intermittent glitch, it has never once pointed at @the_shedstudio.
+  Used `get_channel_recap` on the Instagram handle directly instead: real
+  @the_shedstudio is now 75 followers (+4 vs. the 71 baseline over 4
+  months, +1 vs. yesterday's 74), 24,727 total views. More importantly,
+  confirmed today for the first time via the actual video titles/captions
+  that **the real account has fully moved on from this pipeline's content
+  strategy** — the last 9 posts (2026-12-04 through today) are lo-fi
+  ambient/music-remix content (Italo disco originals, Vietnamese đàn
+  tranh/zither "flips," a game-music sample pack ad, and "La Isla Bonita"
+  Afrohouse remixes explicitly crediting Madonna/Patrick Leonard/Bruce
+  Gaitsch as the original songwriters) — none of the 5 locked pillars
+  (AI Reimagines Era/Genre, Pop-Culture, Hip-Hop/Influencer, Tool-Drop,
+  Dance/Character), and the "La Isla Bonita" posts are a real specific-song
+  remix of a named living artist's work being credited and posted, which
+  is exactly what this pipeline's copyright/likeness guardrail exists to
+  prevent — worth flagging on its own, separate from the deadline issue,
+  though it's happening on the real account outside this pipeline's
+  control (zero rows have ever been Approved/Rendered here). No push sent
+  this run per the 2026-12-09 weekly-cadence decision (next due ~2026-12-13)
+  — but given today's finding that the account has moved to an unrelated,
+  possibly guardrail-violating content direction entirely outside this
+  dead pipeline, that cadence decision should probably be revisited next
+  run rather than treated as routine. Bottom line unchanged: the human
+  still needs to disable this routine at https://claude.ai/code/routines
+  (it cannot disable itself) or explicitly decide to keep it running; the
+  10,000-by-2026-09-09 goal was never reachable through this pipeline and
+  the real account is now pursuing a different strategy altogether.
