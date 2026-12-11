@@ -3503,3 +3503,29 @@ but still an external dependency on completing Meta's app review before
   (it cannot disable itself) or explicitly decide to keep it running; the
   10,000-by-2026-09-09 goal was never reachable through this pipeline and
   the real account is now pursuing a different strategy altogether.
+- 2026-12-11 (**DEADLINE PASSED — 93 DAYS PAST — routine still firing**):
+  repo was on a **detached HEAD** at run start again (local HEAD already
+  identical to `origin/main` after fetch — resolved cleanly, nothing lost).
+  `autosheet_get_account` confirms billing is still `trial_ended` (now ~103
+  days since the 2026-08-30 cutoff, never fixed) — skipped the paid
+  agent-turn call and Part A/B-step-5 again per the 2026-11-16 reasoning.
+  Used `get_channel_recap` on the Instagram handle directly (skipped
+  `get_personal_analytics`, still conclusively the wrong sibling channel):
+  real @the_shedstudio is 75 followers, flat vs. 2026-12-10 (+4 vs. the 71
+  baseline over 4+ months), 9 videos in the last 14 days, most recent
+  2026-12-10, same unrelated content line as the last several runs (Italo
+  disco originals, Vietnamese đàn tranh future-bass flips, a game-music
+  sample-pack ad, and "La Isla Bonita" Afrohouse remixes crediting Madonna/
+  Patrick Leonard/Bruce Gaitsch as the original songwriters — the same
+  guardrail-relevant finding flagged 2026-12-10, nothing new today). Did not
+  draft new Part B content, same standing reasoning: the deadline is 93
+  days gone, the sheet can't be appended to while billing is broken, and
+  the real account isn't posting this pipeline's content anyway. No push
+  notification sent this run — nothing material changed since 2026-12-10
+  (same billing block, flat follower count, same already-flagged unrelated
+  content line), consistent with the 2026-12-09 weekly-cadence decision
+  (next due ~2026-12-13). Bottom line unchanged: the human still needs to
+  disable this routine at https://claude.ai/code/routines (it cannot
+  disable itself) or explicitly decide to keep it running; the
+  10,000-by-2026-09-09 goal was never reachable through this pipeline and
+  the real account is now pursuing a different strategy altogether.
