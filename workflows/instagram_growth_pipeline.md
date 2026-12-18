@@ -3709,3 +3709,34 @@ but still an external dependency on completing Meta's app review before
   explicitly decide to keep it running; the 10,000-by-2026-09-09 goal was
   never reachable through this pipeline and the real account is now
   approaching 100 days into pursuing a different, unrelated strategy.
+- 2026-12-18 (**DEADLINE PASSED — 100 DAYS PAST — routine still firing**):
+  repo was already attached to `main` and identical to `origin/main` at run
+  start (no detached HEAD, working tree clean — no divergence to resolve).
+  `autosheet_get_account` confirms billing is still `trial_ended` (now ~110
+  days since the 2026-08-30 cutoff, never fixed) — skipped the paid
+  agent-turn call and Part A/B-step-5 again per the 2026-11-16 reasoning.
+  Used `get_channel_recap` on the Instagram handle directly (skipped
+  `get_personal_analytics`, still conclusively the wrong sibling channel):
+  real @the_shedstudio is 76 followers, flat vs. every run since 2026-12-12
+  (+5 vs. the 71 baseline over 4+ months), 25,200 total views, 15 videos in
+  the last 14 days, most recent 2026-12-18. Same unrelated content line as
+  the last several runs — Vietnamese trống cơm/đàn t'rưng/đàn tranh
+  instrument flips into amapiano/afro house/future bass, original "lost
+  1968/1978/1984/1989/1995" retro-genre tracks, a Vietnamese game-music
+  sample-pack ad, and still-live "La Isla Bonita" Afrohouse remixes
+  explicitly crediting Madonna/Patrick Leonard/Bruce Gaitsch as the original
+  songwriters (same guardrail-relevant finding flagged 2026-12-10, nothing
+  new today). Did not draft new Part B content, same standing reasoning: the
+  deadline is 100 days gone, the sheet can't be appended to while billing is
+  broken, and the real account isn't posting this pipeline's content anyway.
+  No push notification sent this run — last push was 2026-12-13, nothing
+  material changed since 2026-12-14 (same billing block, flat follower
+  count, same already-flagged unrelated/guardrail-relevant content line),
+  consistent with the 2026-12-09 weekly-cadence decision (next due
+  ~2026-12-20 absent a material change before then). Bottom line unchanged:
+  the human still needs to disable this routine at
+  https://claude.ai/code/routines (it cannot disable itself) or explicitly
+  decide to keep it running; the 10,000-by-2026-09-09 goal was never
+  reachable through this pipeline and the real account has now spent 100
+  days pursuing a completely different, unrelated content strategy on its
+  own.
