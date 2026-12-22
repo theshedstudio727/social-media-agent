@@ -3837,3 +3837,40 @@ but still an external dependency on completing Meta's app review before
   reachable through this pipeline and the real account has now spent 103
   days pursuing a completely different, unrelated content strategy on its
   own.
+- 2026-12-22 (**DEADLINE PASSED — 104 DAYS PAST — routine still firing**):
+  repo was clean and attached to `main`, up to date with `origin/main`.
+  `autosheet_get_account` confirms billing status is still `trial_ended`
+  (114th consecutive day since the 2026-08-30 cutoff) — skipped the paid
+  agent-turn call per the 2026-11-16 reasoning; Part A (nothing to render
+  regardless) and Part B step 5 (sheet append) skipped again as a result.
+  `get_channel_recap` on the explicit handle gives real current
+  @the_shedstudio stats: `subscriber_count` 76, flat vs. every run since
+  2026-12-12 (+5 since the 71 baseline against the 10,000 goal), 25,258
+  total views, 21 videos in a 45-day lookback, most recent 2026-12-21.
+  Same unrelated content line as the last several runs — Vietnamese
+  instrument flips (đàn kìm, trống cơm, đàn t'rưng, đàn tranh) into
+  neo-soul/amapiano/afro house/future bass, original "lost
+  1968/1978/1984/1989/1995/1999" retro-genre tracks, and the Vietnamese
+  game-music sample-pack ad. Widened the lookback to 45 days specifically
+  to recheck the 2026-12-10 guardrail-relevant finding: the five "La Isla
+  Bonita" Afrohouse posts (2026-12-04 through 12-06) explicitly crediting
+  Madonna/Patrick Leonard/Bruce Gaitsch as original songwriters are still
+  live and unchanged, but no new ones have been posted since 12-06 — same
+  standing concern, nothing new to escalate today. `get_personal_analytics`
+  again returned the same wrong sibling YouTube-Shorts channel
+  (`total_followers` now 52, channel_uuid `93ff905d-...`) — not
+  @the_shedstudio, same channel-mismatch bug flagged since 2026-08-11/08-24.
+  Did not draft new Part B content, same standing reasoning: the deadline
+  is 104 days gone, the sheet can't be appended to while billing is
+  broken, and the real account isn't posting this pipeline's content
+  anyway. No push notification sent this run — last push was 2026-12-20
+  (2 days ago), nothing material changed (same billing block, flat
+  follower count, same already-flagged unrelated/guardrail-relevant
+  content line, no new guardrail posts), consistent with the weekly-cadence
+  decision (next due ~2026-12-27 absent a material change before then).
+  Bottom line unchanged: the human still needs to disable this routine at
+  https://claude.ai/code/routines (it cannot disable itself) or explicitly
+  decide to keep it running; the 10,000-by-2026-09-09 goal was never
+  reachable through this pipeline and the real account has now spent 104
+  days pursuing a completely different, unrelated content strategy on its
+  own.
