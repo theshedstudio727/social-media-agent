@@ -3910,3 +3910,36 @@ but still an external dependency on completing Meta's app review before
   10,000-by-2026-09-09 goal was never reachable through this pipeline and
   the real account has now spent 106 days pursuing a completely different,
   unrelated content strategy on its own.
+- 2026-12-25 (**DEADLINE PASSED — 107 DAYS PAST — routine still firing**):
+  repo was clean and attached to `main`, up to date with `origin/main` (no
+  detached-HEAD issue this run). `autosheet_get_account` still returns
+  billing status `trial_ended` — skipped the paid agent-turn call per the
+  2026-11-16 reasoning; Part A (nothing to render regardless) and Part B
+  step 5 (sheet append) skipped again as a result. **New this run:**
+  `get_channel_recap` and `get_personal_analytics` both now fail with
+  `plan_insufficient` — "Sandcastles tools aren't available for this
+  account... doesn't have an active Sandcastles subscription" — a
+  different, harder failure than the standing `get_personal_analytics`
+  channel-mismatch bug (flagged since 2026-08-11/08-24): as of 2026-12-24
+  `get_channel_recap` was still returning real @the_shedstudio stats
+  (76 followers, flat), so the Sandcastles subscription itself appears to
+  have lapsed sometime in the last 24 hours, on top of the pre-existing
+  Autosheet `trial_ended` cutoff. Both of this pipeline's two paid
+  connectors are now fully blocked — there is no real follower/performance
+  data available at all this run, and no way to independently re-check the
+  2026-12-10 guardrail finding (the "La Isla Bonita" posts) either; it
+  should be presumed unchanged but is now unverifiable from here. Did not
+  draft new Part B content, same standing reasoning: the deadline is 107
+  days gone, the sheet can't be appended to while billing is broken, and
+  the real account isn't posting this pipeline's content anyway. Push
+  notification sent this run — both the new Sandcastles subscription lapse
+  (a material change) and the weekly cadence (last push 2026-12-20, due
+  ~2026-12-27, close enough given the new blocker) call for one. Bottom
+  line unchanged but now more urgent: the human still needs to disable
+  this routine at https://claude.ai/code/routines (it cannot disable
+  itself) or explicitly decide to keep it running; the 10,000-by-
+  2026-09-09 goal was never reachable through this pipeline, the real
+  account has now spent 107 days pursuing a completely different,
+  unrelated content strategy on its own, and as of today both Autosheet
+  and Sandcastles are billing-blocked, so this routine can currently do
+  nothing at all except burn a run each day.
