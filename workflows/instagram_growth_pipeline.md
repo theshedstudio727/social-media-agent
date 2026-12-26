@@ -3943,3 +3943,30 @@ but still an external dependency on completing Meta's app review before
   unrelated content strategy on its own, and as of today both Autosheet
   and Sandcastles are billing-blocked, so this routine can currently do
   nothing at all except burn a run each day.
+- 2026-12-26 (**DEADLINE PASSED — 108 DAYS PAST — routine still firing**):
+  repo was again in detached-HEAD state on arrival (same recurring issue
+  as run 84 and others); re-attached a local `main` to `origin/main`
+  before touching anything. `autosheet_get_account` still returns billing
+  status `trial_ended` — skipped the paid agent-turn call per the
+  2026-11-16 reasoning; Part A (nothing to render regardless) and Part B
+  step 5 (sheet append) skipped again. Both `get_personal_analytics` and
+  `get_channel_recap` still fail with `plan_insufficient`, same as
+  yesterday — no change, Sandcastles subscription has not been restored.
+  No real follower/performance data available again this run; the
+  2026-12-10 guardrail finding ("La Isla Bonita" Afrohouse posts crediting
+  Madonna/Patrick Leonard/Bruce Gaitsch) remains unverifiable from here and
+  should still be presumed unchanged. Did not draft new Part B content,
+  same standing reasoning: the deadline is 108 days gone, the sheet can't
+  be appended to while billing is broken, and the real account isn't
+  posting this pipeline's content anyway. No push notification sent this
+  run — last push was 2026-12-25 (yesterday), nothing material changed
+  since then (both connectors already known-blocked, no new guardrail
+  posts to check), consistent with the weekly-cadence decision (next push
+  due ~2027-01-01 absent a material change before then). Bottom line
+  unchanged: the human still needs to disable this routine at
+  https://claude.ai/code/routines (it cannot disable itself) or explicitly
+  decide to keep it running; the 10,000-by-2026-09-09 goal was never
+  reachable through this pipeline, the real account has now spent 108 days
+  pursuing a completely different, unrelated content strategy on its own,
+  and both Autosheet and Sandcastles remain billing-blocked, so this
+  routine is still doing nothing at all except burning a run each day.
