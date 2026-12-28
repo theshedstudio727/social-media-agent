@@ -3997,3 +3997,28 @@ but still an external dependency on completing Meta's app review before
   unrelated content strategy on its own, and both Autosheet and
   Sandcastles remain billing-blocked, so this routine is still doing
   nothing at all except burning a run each day.
+- 2026-12-28 (**DEADLINE PASSED — 110 DAYS PAST — routine still firing**):
+  repo was clean and already attached to `main`/`origin/main` on arrival
+  this time (the detached-HEAD issue from several prior runs did not
+  recur). `get_personal_analytics` still fails with `plan_insufficient`
+  (Sandcastles subscription still lapsed). Attempted the Autosheet read
+  via `autosheet_start_agent_google_sheets_spreadsheet` (a find-only
+  prompt, no writes) and it still came back `trial_ended`/
+  `api-billing-free-trial-ended`; confirmed via `autosheet_get_account`
+  (free, no credit cost) rather than retrying the paid call again. Part A
+  (nothing to render regardless) and Part B step 5 (sheet append) skipped
+  again as a result. Did not draft new Part B content, same standing
+  reasoning: the deadline is 110 days gone, the sheet can't be appended to
+  while billing is broken, and the real account isn't posting this
+  pipeline's content anyway. No push notification sent this run — last
+  push was 2026-12-25 (3 days ago), nothing material changed since then
+  (both connectors already known-blocked, no new guardrail posts to
+  check), consistent with the weekly-cadence decision (next push due
+  ~2027-01-01 absent a material change before then). Bottom line
+  unchanged: the human still needs to disable this routine at
+  https://claude.ai/code/routines (it cannot disable itself) or explicitly
+  decide to keep it running; the 10,000-by-2026-09-09 goal was never
+  reachable through this pipeline, the real account has now spent 110 days
+  pursuing a completely different, unrelated content strategy on its own,
+  and both Autosheet and Sandcastles remain billing-blocked, so this
+  routine is still doing nothing at all except burning a run each day.
