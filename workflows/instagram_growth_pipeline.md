@@ -4076,3 +4076,36 @@ but still an external dependency on completing Meta's app review before
   pursuing a completely different, unrelated content strategy on its own,
   and both Autosheet and Sandcastles remain billing-blocked, so this
   routine is still doing nothing at all except burning a run each day.
+- 2026-12-31 (**DEADLINE PASSED — 113 DAYS PAST — routine still firing**):
+  repo was again in detached-HEAD state on arrival (same recurring issue
+  as several prior runs); re-attached `main` to `origin/main` (clean
+  2-commit fast-forward onto the 2026-12-30 log entry, nothing lost).
+  `autosheet_get_account` (free, no credit cost) still returns billing
+  status `trial_ended` — skipped the paid agent-turn call per the
+  2026-11-16 reasoning. Part A (nothing to render regardless) and Part B
+  step 5 (sheet append) skipped again as a result. **Material change:**
+  `check_connection` on Sandcastle_API now reports `plan_name: "Pro"`
+  instead of the `plan_insufficient` status seen on every run since
+  2026-12-25 — the Sandcastles subscription appears to have been restored.
+  However, `get_personal_analytics` and `list_reports` both still come
+  back empty (no stats, no charts, no recent videos, no reports), which
+  per the tool's own documentation means there is still no verified
+  channel in this workspace — so despite the billing fix, no real
+  follower/performance number is available this run either, and the
+  2026-12-10 guardrail finding ("La Isla Bonita" Afrohouse posts crediting
+  Madonna/Patrick Leonard/Bruce Gaitsch) remains unverifiable from here.
+  Did not draft new Part B content, same standing reasoning: the deadline
+  is 113 days gone, the sheet still can't be appended to while Autosheet
+  billing is broken, and the real account isn't posting this pipeline's
+  content anyway. **Push notification sent this run** — the Sandcastles
+  billing-status change is the first material change in a week and it's
+  the last day of the year, both good reasons to surface this a day ahead
+  of the weekly cadence (last push 2026-12-25; next would otherwise be
+  ~2027-01-01). Bottom line unchanged and now entering its fourth month:
+  the human still needs to disable this routine at
+  https://claude.ai/code/routines (it cannot disable itself) or explicitly
+  decide to keep it running; the 10,000-by-2026-09-09 goal was never
+  reachable through this pipeline, the real account has spent 113 days
+  pursuing a completely different, unrelated content strategy on its own,
+  and Autosheet remains billing-blocked, so this routine is still doing
+  nothing useful except burning a run each day.
