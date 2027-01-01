@@ -4109,3 +4109,46 @@ but still an external dependency on completing Meta's app review before
   pursuing a completely different, unrelated content strategy on its own,
   and Autosheet remains billing-blocked, so this routine is still doing
   nothing useful except burning a run each day.
+- 2027-01-01 (**DEADLINE PASSED — 114 DAYS PAST — routine still firing**):
+  repo was clean and attached to `main`/`origin/main` on arrival, no
+  detached-HEAD issue this time. `autosheet_get_account` (free) still
+  returns billing status `trial_ended` — skipped the paid agent-turn call
+  per the 2026-11-16 reasoning, so Part A (check Approved rows) and Part B
+  step 5 (sheet append) were skipped again. **Material change — real
+  analytics obtained for the first time in weeks:** `check_connection`
+  confirms Sandcastles plan is `Pro`, but `get_personal_analytics` still
+  returned empty (`{"stats":{},"charts":{},"recent_videos":[]}`) — per
+  the 2026-08-11 note this means no *verified* channel, which turns out to
+  be separate from being on the watchlist. `list_watchlist_channels` showed
+  @the_shedstudio had fallen off the watchlist entirely (35 other channels,
+  none of them it) despite the billing lapse/restore being unrelated to
+  watchlist membership — re-added it via the full-URL method
+  (`add_channels_to_watchlist`), and `get_channel_recap` (which doesn't
+  need "verified", just watchlist membership) returned full real data
+  immediately, no scrape delay this time: **76 followers** (vs. 71 baseline,
+  vs. the 10,000 goal), 15 videos in the Dec 8–21 window averaging ~37
+  views and a 0.6% engagement rate. Confirms again that the real account
+  is not running this pipeline's 5-pillar content at all — every post in
+  the window is "original retro-era tracks" (trance/psych-rock/new-jack-
+  swing/disco/eurodance/italo-disco, explicitly captioned "no sample, no
+  cover") or Vietnamese-instrument explainers flipped into modern genres
+  (afrohouse/amapiano/future-bass/neo-soul), monetized via
+  `theshedstudio.ai` licensing and a `theshedstudio.itch.io` game-music
+  pack — a licensing/sample-pack micro-business, not an AI pop-culture/
+  hip-hop/dance Reels growth play. No Madonna/"La Isla Bonita" credit
+  visible in this window (different from the 2026-12-10 guardrail finding),
+  but that's a different time slice, not confirmation the concern is
+  resolved. Did not draft new Part B content, same standing reasoning: the
+  deadline is 114 days gone, the sheet can't be appended to while Autosheet
+  billing is broken, and the real account is running a completely different
+  business on its own. **Push notification sent this run** — first real
+  follower/performance numbers obtained in a long time is a material
+  change worth surfacing even though it's only a day after the last push
+  (2026-12-31). Bottom line unchanged and entering its fourth month: the
+  human still needs to disable this routine at
+  https://claude.ai/code/routines (it cannot disable itself) or explicitly
+  decide to keep it running; the 10,000-by-2026-09-09 goal was never
+  reachable through this pipeline, the real @the_shedstudio account is at
+  76 followers running an unrelated licensing/sample-pack business, and
+  Autosheet remains billing-blocked, so this routine is still doing
+  nothing useful except burning a run each day.
